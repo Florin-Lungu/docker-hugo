@@ -15,7 +15,7 @@
 
 ## :heartbeat: Updates
 
-* Hugo: [`0.170.1`](https://github.com/Florin-Lungu/docker-hugo/releases/tag/0.170.1) => `NEXT`
+* Hugo: [`0.171.0`](https://github.com/Florin-Lungu/docker-hugo/releases/tag/0.171.0) => `NEXT`
 
 
 ## Docker images
@@ -39,9 +39,6 @@ This release is available from Docker Hub as project `floryn90/hugo` with the fo
 | `pandoc`                     | `NEXT-pandoc`                              |
 | `pandoc-ci`                  | `NEXT-pandoc-ci`                           |
 | `pandoc-onbuild`             | `NEXT-pandoc-onbuild`                      |
-| `sass`                       | `NEXT-sass`                                |
-| `sass-ci`                    | `NEXT-sass-ci`                             |
-| `sass-onbuild`               | `NEXT-sass-onbuild`                        |
 | `ext-alpine`                 | `NEXT-ext-alpine`                          |
 | `ext-alpine-ci`              | `NEXT-ext-alpine-ci`                       |
 | `ext-alpine-onbuild`         | `NEXT-ext-alpine-onbuild`                  |
