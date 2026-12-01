@@ -18,7 +18,7 @@ images:
       - golang
       - yarn
       - postcss
-      - rst2html
+      - rst2html5
       - defaultuser
     platforms:
       - linux/amd64
@@ -82,8 +82,8 @@ tests:
     entrypoint: postcss
     command: --version
 
-  rst2html:
-    entrypoint: rst2html
+  rst2html5:
+    entrypoint: rst2html5
     command: --version
     
   defaultuser:

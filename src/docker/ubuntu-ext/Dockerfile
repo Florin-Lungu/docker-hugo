@@ -43,9 +43,9 @@ RUN true \
  && apt -y full-upgrade \
  && DEBIAN_FRONTEND=noninteractive apt install -y curl git gnupg apt-transport-https lsb-release \
  #
- # Install Python 3 and rst2html
+ # Install Python 3 and rst2html5
  && DEBIAN_FRONTEND=noninteractive apt install -y --no-install-recommends python3-minimal python3-pip python3-setuptools python3-wheel \
- && pip install --break-system-packages rst2html \
+ && pip install --break-system-packages rst2html5 \
  #
  # Install NodeJS and tooling
  && apt install -y ca-certificates curl gnupg \
