@@ -38,8 +38,8 @@ RUN true \
  && npm install -g corepack autoprefixer postcss postcss-cli @babel/cli @babel/core @fullhuman/postcss-purgecss \
  && corepack enable yarn \
  #
- # Install rst2html
- && pip install --break-system-packages rst2html \
+ # Install rst2html5
+ && pip install --break-system-packages rst2html5 \
  #
  # Cleaning
  && apk del py-pip py-setuptools \ 

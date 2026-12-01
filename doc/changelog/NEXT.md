@@ -1,6 +1,6 @@
 ## :loudspeaker: Breaking changes
 
-*Nothing*
+* The `rst2html` package is no longer available. In `ext` images (alpine, debian, ubuntu) it has been replaced by `rst2html5`; use the `rst2html5` command instead of `rst2html`.
 
 
 ## :tada: Features
