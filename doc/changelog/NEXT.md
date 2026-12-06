@@ -1,6 +1,6 @@
 ## :loudspeaker: Breaking changes
 
-* The `rst2html` package is no longer available. In `ext` images (alpine, debian, ubuntu) it has been replaced by `rst2html5`; use the `rst2html5` command instead of `rst2html`.
+*Nothing*
 
 
 ## :tada: Features
@@ -15,7 +15,7 @@
 
 ## :heartbeat: Updates
 
-* Hugo: [`0.171.0`](https://github.com/Florin-Lungu/docker-hugo/releases/tag/0.171.0) => `NEXT`
+* Hugo: [`0.171.1`](https://github.com/Florin-Lungu/docker-hugo/releases/tag/0.171.1) => `NEXT`
 
 
 ## Docker images
