@@ -3,6 +3,7 @@
 Default minimal image based upon [Busybox](https://hub.docker.com/r/_/busybox/):
 * Aliases: `latest`, `busybox`, `busybox-ci`, `ci`, `busybox-onbuild`, `onbuild`
 <!-- * Hugo NEXT: `NEXT-busybox`, `NEXT`, `NEXT-busybox-ci`, `NEXT-ci`, `NEXT-busybox-onbuild`, `NEXT-onbuild` -->
+* Hugo 0.173.1: `0.173.1-busybox`, `0.173.1`, `0.173.1-busybox-ci`, `0.173.1-ci`, `0.173.1-busybox-onbuild`, `0.173.1-onbuild`
 * Hugo 0.173.0: `0.173.0-busybox`, `0.173.0`, `0.173.0-busybox-ci`, `0.173.0-ci`, `0.173.0-busybox-onbuild`, `0.173.0-onbuild`
 * Hugo 0.172.4: `0.172.4-busybox`, `0.172.4`, `0.172.4-busybox-ci`, `0.172.4-ci`, `0.172.4-busybox-onbuild`, `0.172.4-onbuild`
 * Hugo 0.172.3: `0.172.3-busybox`, `0.172.3`, `0.172.3-busybox-ci`, `0.172.3-ci`, `0.172.3-busybox-onbuild`, `0.172.3-onbuild`
@@ -210,6 +211,7 @@ Default minimal image based upon [Busybox](https://hub.docker.com/r/_/busybox/):
 Image based upon [Debian](https://hub.docker.com/r/_/debian/) with Dart Sass Embedded installed:
 * Aliases: `sass`, `sass-ci`, `sass-onbuild`
 <!-- * Hugo NEXT: `NEXT-sass`, `NEXT-sass-ci`, `NEXT-sass-onbuild` -->
+* Hugo 0.173.1: `0.173.1-sass`, `0.173.1-sass-ci`, `0.173.1-sass-onbuild`
 * Hugo 0.173.0: `0.173.0-sass`, `0.173.0-sass-ci`, `0.173.0-sass-onbuild`
 * Hugo 0.172.4: `0.172.4-sass`, `0.172.4-sass-ci`, `0.172.4-sass-onbuild`
 * Hugo 0.172.3: `0.172.3-sass`, `0.172.3-sass-ci`, `0.172.3-sass-onbuild`
@@ -224,6 +226,7 @@ Image based upon [Debian](https://hub.docker.com/r/_/debian/) with Dart Sass Emb
 Minimal image based upon [Alpine](https://hub.docker.com/r/_/alpine/):
 * Aliases: `alpine`, `alpine-ci`, `alpine-onbuild`, `ext-alpine`, `ext-alpine-ci`, `ext-alpine-onbuild`
 <!-- * Hugo NEXT: `NEXT-alpine`, `NEXT-alpine-ci`, `NEXT-alpine-onbuild`, `NEXT-ext-alpine`, `NEXT-ext-alpine-ci`, `NEXT-ext-alpine-onbuild` -->
+* Hugo 0.173.1: `0.173.1-alpine`, `0.173.1-alpine-ci`, `0.173.1-alpine-onbuild`, `0.173.1-ext-alpine`, `0.173.1-ext-alpine-ci`, `0.173.1-ext-alpine-onbuild`
 * Hugo 0.173.0: `0.173.0-alpine`, `0.173.0-alpine-ci`, `0.173.0-alpine-onbuild`, `0.173.0-ext-alpine`, `0.173.0-ext-alpine-ci`, `0.173.0-ext-alpine-onbuild`
 * Hugo 0.172.4: `0.172.4-alpine`, `0.172.4-alpine-ci`, `0.172.4-alpine-onbuild`, `0.172.4-ext-alpine`, `0.172.4-ext-alpine-ci`, `0.172.4-ext-alpine-onbuild`
 * Hugo 0.172.3: `0.172.3-alpine`, `0.172.3-alpine-ci`, `0.172.3-alpine-onbuild`, `0.172.3-ext-alpine`, `0.172.3-ext-alpine-ci`, `0.172.3-ext-alpine-onbuild`
