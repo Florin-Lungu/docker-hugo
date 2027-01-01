@@ -15,7 +15,7 @@
 
 ## :heartbeat: Updates
 
-* Hugo: [`0.173.2`](https://github.com/Florin-Lungu/docker-hugo/releases/tag/0.173.2) => `NEXT`
+* Hugo: [`0.174.0`](https://github.com/Florin-Lungu/docker-hugo/releases/tag/0.174.0) => `NEXT`
 
 
 ## Docker images
